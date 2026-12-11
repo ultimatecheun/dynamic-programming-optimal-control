@@ -19,10 +19,13 @@ Each folder contains its own `ex02_dpa_*.m` entry script, Simulink model, and sy
 ## Run it
 
 ```matlab
-% 1) Install the yadpf framework and add it to your MATLAB path (see Attribution)
+% 1) From the repo root, in MATLAB:
+setup                  % fetches yadpf into third_party/ (first run only) and adds it to your path
 % 2) From any example folder, in MATLAB:
 ex02_dpa_mass          % (mass-damper)  — or ex02_dpa_singleLink / ex02_dpa_Pendulum
 ```
+
+`setup` downloads the yadpf framework (see Attribution) into `third_party/` on the first run and adds it to the MATLAB path for the session. The `third_party/` folder is not committed; run `setup` again after restarting MATLAB.
 
 Each script solves the DP problem, traces the optimal trajectory, and plots the optimal states and control input.
 
