@@ -5,3 +5,6 @@ slprj/
 *.mexw64
 __pycache__/
 .ipynb_checkpoints/
+
+# Fetched by setup.m; never committed.
+third_party/
